@@ -1,0 +1,4 @@
+CHECKPOINT_FILENAME=sd_xl_base_1.0.safetensors
+CHECKPOINT_REVISION=f298da3c058bd8f1f1c62f3ecfa775244a243897
+CHECKPOINT_SHA256=31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b
+CHECKPOINT_URL=https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/f298da3c058bd8f1f1c62f3ecfa775244a243897/sd_xl_base_1.0.safetensors
